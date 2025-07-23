@@ -1,7 +1,6 @@
 Welcome to the palette3_klipper_guide wiki. Please find resources for the Palette 3 on the right hand side.
 
 # Documentation Layout
-***
 Documentation will be listed in the Wiki primarily. In order for you to be able to be able to extend the operability of the Palette 3, there are things you need to do first. In categories, you will find on the Wiki:
 
 1. Gaining access to Palette 3
