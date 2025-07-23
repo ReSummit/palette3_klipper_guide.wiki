@@ -4,7 +4,7 @@ Welcome to the palette3_klipper_guide wiki. Please find resources for the Palett
 Documentation will be listed in the Wiki primarily. In order for you to be able to be able to extend the operability of the Palette 3, there are things you need to do first. In categories, you will find on the Wiki:
 
 1. Gaining access to Palette 3
-2. Understanding how software on the Palette 3 works
+2. High Level Palette 3 Software Description
 3. How to not break the Palette 3 software
 
 In later topics, this documentation will also demonstrate the inner workings of the Palette 3 to the best of my ability. These include:
